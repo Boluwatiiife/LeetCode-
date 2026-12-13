@@ -34,4 +34,5 @@ func main() {
 	fmt.Println(countDominantElements([]int{96, 75, 55}))
 	fmt.Println(math.Ceil(96 + 55))
 	fmt.Println(math.Ceil(float64(96+55) / float64(2)))
+	fmt.Println(string(rune('a' + 1)))
 }
